@@ -1,0 +1,86 @@
+:root {
+    --red-main: #dc3545;
+    --red-dark: #b02a37;
+    --red-light: #f8d7da;
+    --primary-text: #212529;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: var(--primary-text);
+}
+
+.container {
+    padding-bottom: 20px;
+}
+
+.wmsu-red-bg {
+    background-color: #990000 !important;
+}
+
+
+.navbar-dark.bg-primary {
+    background-color: var(--red-dark) !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-text {
+    color: #ffffff !important;
+}
+
+.card-title.text-danger {
+    color: var(--red-dark) !important;
+    font-weight: bold;
+}
+
+.card-body {
+    border-top: 3px solid var(--red-main);
+    transition: transform 0.2s;
+}
+
+.card-body:hover {
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background-color: var(--red-main);
+    border-color: var(--red-main);
+    font-weight: 500;
+}
+
+.btn-primary:hover {
+    background-color: var(--red-dark);
+    border-color: var(--red-dark);
+}
+
+.btn-success {
+    background-color: #198754;
+    border-color: #198754;
+}
+
+.btn-success:hover {
+    background-color: #157347;
+    border-color: #157347;
+}
+
+.table-responsive {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.table thead th {
+    background-color: #e9ecef;
+    border-bottom: 2px solid var(--red-main);
+}
+
+.table-hover tbody tr:hover {
+    background-color: var(--red-light) !important;
+}
+
+.btn-info {
+    background-color: #0dcaf0;
+    border-color: #0dcaf0;
+}
+
+.badge.bg-success { background-color: #198754 !important; }
+.badge.bg-danger { background-color: #dc3545 !important; }
+.badge.bg-warning { background-color: #ffc107 !important; color: #212529 !important; }
